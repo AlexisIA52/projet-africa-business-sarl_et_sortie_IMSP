@@ -30,7 +30,7 @@ Le projet est divisé en trois documents principaux disponibles au format PDF :
 
 Les diagrammes de modélisation ont été réalisés sur **Lucidchart**. Vous pouvez les consulter, les modifier ou les exporter directement via le lien ci-dessous :
 
-👉 **[Accéder aux diagrammes UML sur Lucid]([https://lucid.app/lucidchart/8e230916-a5fe-43e8-a410-ac5676581a8f/edit?viewport_loc=-762%2C81%2C3524%2C1900%2Cpage5&invitationId=inv_201459c3-12bc-4bc0-a0c4-eec5ee83cac1])**
+👉 **[Accéder aux diagrammes UML sur Lucid](https://lucid.app/lucidchart/8e230916-a5fe-43e8-a410-ac5676581a8f/edit?viewport_loc=-762%2C81%2C3524%2C1900%2Cpage5&invitationId=inv_201459c3-12bc-4bc0-a0c4-eec5ee83cac1)**
 *Inclus : Diagrammes de Cas d'Utilisation, de Classes, de Séquence, d'Activité et de Déploiement.*
 
 ---
